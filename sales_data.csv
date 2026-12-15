@@ -1,0 +1,11 @@
+Product,Category,Quantity,Price,Revenue
+Laptop,Electronics,2,50000,100000
+Mobile,Electronics,5,15000,75000
+Tablet,Accessories,3,10000,30000
+Laptop,Electronics,1,50000,50000
+Mobile,Electronics,4,15000,60000
+Tablet,Accessories,2,10000,20000
+Laptop,Electronics,3,50000,150000
+Mobile,Electronics,6,15000,90000
+Tablet,Accessories,1,10000,10000
+Laptop,Electronics,2,50000,100000
